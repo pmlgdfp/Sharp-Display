@@ -6,6 +6,14 @@ EuroScope nítido em ecrãs a 125% ou 150%.
 
 ![Sharp Display](images/z-sharp.png)
 
+## Instalar e usar, em resumo
+
+1. Fecha o EuroScope.
+2. Abre **Sharp-Display.exe** e carrega em **On**.
+3. Abre o EuroScope.
+
+## Introdução
+
 ### O que é
 
 O **Sharp Display** desliga o esticar do Windows no EuroScope. Sem ele, num ecrã a 125% ou 150%, as letras ficam desfocadas.

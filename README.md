@@ -6,6 +6,14 @@ A sharp EuroScope on displays at 125% or 150%.
 
 ![Sharp Display](images/z-sharp.png)
 
+## Install and use, in short
+
+1. Close EuroScope.
+2. Open **Sharp-Display.exe** and press **On**.
+3. Open EuroScope.
+
+## Introduction
+
 ### What it is
 
 **Sharp Display** switches off the Windows scaling for EuroScope. Without it, on a display at 125% or 150%, the letters look blurred.
