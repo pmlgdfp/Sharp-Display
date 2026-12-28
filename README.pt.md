@@ -2,13 +2,15 @@
 
 EuroScope nítido em ecrãs a 125% ou 150%.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Sharp-Display-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Sharp-Display/releases/latest) · [Manual em PDF](manual/Sharp-Display-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Sharp-Display/total?label=downloads)
 
 ![Sharp Display](images/z-sharp.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Sharp-Display-Quick.exe`](download/Sharp-Display-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Sharp-Display-Quick.exe`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope.
 
 Também há o instalador normal, o `.zip` e os ficheiros soltos: está tudo em [Instalar](#instalar).
@@ -31,16 +33,16 @@ O **Sharp Display** desliga o esticar do Windows no EuroScope. Sem ele, num ecr�
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Sharp-Display/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Sharp-Display-Quick.exe`](download/Sharp-Display-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Sharp-Display-Setup.exe`](download/Sharp-Display-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Sharp-Display.zip`](download/Sharp-Display.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
-| [`Sharp-Display.exe`](download/Sharp-Display.exe?raw=true) | O programa, com um botão para ligar e outro para desligar. |
-| [`Sharp-Display-On.reg`](download/Sharp-Display-On.reg?raw=true) | Faz o mesmo, sem programa: duplo clique. |
-| [`Sharp-Display-Off.reg`](download/Sharp-Display-Off.reg?raw=true) | Volta atrás. |
+| [`Sharp-Display-Quick.exe`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Sharp-Display-Setup.exe`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Sharp-Display.zip`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display.zip) | Tudo numa pasta, com este manual e as licenças. |
+| [`Sharp-Display.exe`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display.exe) | O programa, com um botão para ligar e outro para desligar. |
+| [`Sharp-Display-On.reg`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display-On.reg) | Faz o mesmo, sem programa: duplo clique. |
+| [`Sharp-Display-Off.reg`](https://github.com/pmlgdfp/Sharp-Display/releases/latest/download/Sharp-Display-Off.reg) | Volta atrás. |
 
 ### Rápido
 
